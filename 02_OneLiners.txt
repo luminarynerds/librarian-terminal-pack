@@ -1,0 +1,25 @@
+Copy-Paste Library One-Liners
+
+Count today's loans:
+  grep "$(date +%F)" loans.csv | wc -l
+
+Backup loans with today's date:
+  cp loans.csv loans-$(date +%F).csv
+
+Find any barcode containing 3928:
+  grep -i 3928 barcodes.txt
+
+Bulk-rename cover scans .jpeg → .jpg:
+  for f in *.jpeg; do mv "$f" "${f%.jpeg}.jpg"; done
+
+List biggest MARC files first:
+  ls -lhS *.mrc | head
+
+Live-watch the check-in log:
+  tail -f /var/log/checkins.log
+
+Quick disk-space check:
+  df -h .
+
+Random emoji password (three emoji):
+  curl -s https://unicode.org/Public/emoji/15.0/emoji-test.txt | grep -E '^[0-9A-F].*; fully-qualified' | shuf | head -3 | cut -d' ' -f1

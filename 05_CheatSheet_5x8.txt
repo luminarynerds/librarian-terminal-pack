@@ -1,0 +1,13 @@
+Librarian Terminal Cheat Sheet – 5×8 print-and-tape
+
+pwd          where am I?
+ls           list files
+cd FOLDER    open folder
+grep WORD    search inside file
+cp old new   copy file
+history      see last commands
+Tab          auto-complete
+Ctrl-C       cancel
+Ctrl-A       start of line
+Ctrl-E       end of line
+↑ / ↓        scroll history

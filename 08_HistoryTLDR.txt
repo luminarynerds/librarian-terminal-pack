@@ -1,0 +1,12 @@
+TL;DR Terminal History
+
+1950s – Punch-cards → print-out (batch)
+1961 – CTSS first interactive prompt
+1965 – Multics coins "shell"
+1971 – Unix + pipes (Lego for text)
+1975 – VT100 CRT screen
+1981 – MS-DOS prompt on PCs
+2000s – SSH into cloud
+2020s – Browser terminals + AI prompts
+
+Moral: every AI code-generator ends with curl | bash — same flow since 1961.

@@ -1,0 +1,25 @@
+Common Errors & Instant Fixes
+
+ERROR: "command not found"
+→ Did you mistype? Use Tab to autocomplete.
+→ Is the program installed? sudo apt install <name>
+
+ERROR: "Permission denied"
+→ Do you own the file? ls -l
+→ Need admin? sudo !! (re-runs last command with sudo)
+
+ERROR: "No such file or directory"
+→ Check spelling and case (Linux is case-sensitive).
+→ Are you in the right folder? pwd
+
+ERROR: "Connection refused" (web stuff)
+→ Is the server running? node app.js
+→ Firewall or wrong port? Try localhost:8080 first.
+
+ERROR: "Port already in use"
+→ Find who's using it: lsof -i :8080
+→ Kill it: kill -9 <PID>
+
+ERROR: Terminal frozen
+→ Press Ctrl-C to cancel current command.
+→ If that fails, type reset and press Enter.

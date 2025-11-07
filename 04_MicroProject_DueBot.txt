@@ -1,0 +1,28 @@
+Micro-Project: Due-Date Reminder Bot (20 min)
+
+1. Make folder and data:
+   mkdir due-bot && cd due-bot
+   cat > loans.csv
+   paste:
+   patron,book,due
+   alice,NeuroTribes,2025-07-20
+   bob,The Hobbit,2025-07-22
+   carol,The Reason I Jump,2025-07-24
+   Ctrl-D to save.
+
+2. Write the bot:
+   nano overdue.py
+   (copy code from earlier reply or GitHub gist)
+
+3. Run it:
+   python3 overdue.py
+   Output: alice owes NeuroTribes (3 days overdue) etc.
+
+4. Make it executable:
+   chmod +x overdue.py
+   ./overdue.py
+
+5. Optional colour:
+   print(f"\033[31m{patron}\033[0m owes {book} ({days_overdue} days overdue)")
+
+Next: pipe to less, redirect to file, or schedule with cron.

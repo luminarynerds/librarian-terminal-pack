@@ -1,0 +1,17 @@
+Links & Next Steps
+
+GitHub repo (updated monthly):
+  https://github.com/yourhandle/librarian-terminal-pack
+
+Monthly "Terminal Tea Break" Zoom:
+  https://bit.ly/terminal-tea-break
+
+Discord server (noob-friendly):
+  https://discord.gg/library-tech
+
+Keep going:
+  1. Read "The Linux Command Line" (free PDF)
+  2. Try the next micro-project: barcode-counter.py
+  3. Schedule your first cron job: daily backup at 3 a.m.
+
+Stamp today's date here when you finish your first script: ___________

@@ -1,0 +1,22 @@
+Fun One-Liners
+
+Talking cow:
+  fortune | cowsay
+
+Weather forecast ASCII:
+  curl wttr.in/Detroit?0
+
+Matrix rain:
+  cmatrix    (q to quit)
+
+Terminal fireplace:
+  aafire     (q to quit)
+
+Random inspiring quote:
+  curl -s https://api.quotable.io/random | jq -r .content | cowsay
+
+Make terminal speak (Mac):
+  say "Welcome to the library, $(whoami)"
+
+Bubble-wrap pop:
+  for i in {1..50}; do echo -n "🎈 "; done; echo

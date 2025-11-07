@@ -1,0 +1,24 @@
+Thermal Printer Reconnect – Checklist
+
+SYMPTOM 1: "Printer not detected"
+1 Unplug power 30 s → replug
+2 Swap USB/Ethernet cable
+3 Different USB port (no hub)
+4 Power printer first, then PC
+5 Re-install driver from maker site
+
+SYMPTOM 2: "Wi-Fi won't join"
+1 Print network page (hold FEED 3-5 s) – IP ≠ 0.0.0.0
+2 Move printer within 3 m of router, force 2.4 GHz
+3 Re-enter Wi-Fi password via printer menu
+4 Assign static IP so it doesn't vanish
+
+SYMPTOM 3: "Prints garbage / blank"
+1 Thermal paper upside-down? Scratch grey mark = correct side
+2 Clean print-head with 70 % isopropyl swab
+3 Calibrate labels: hold FEED 3 s until 2-3 labels feed
+4 Check driver paper size (80 mm vs 58 mm)
+
+Nuclear option (Windows PowerShell Admin):
+  Get-Service -Name Spooler | Restart-Service
+  Remove-Item "C:\Windows\System32\spool\PRINTERS\*" -Force

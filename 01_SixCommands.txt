@@ -1,0 +1,10 @@
+The Only Six You Need Today
+
+1. pwd          – "Where am I in the folder tree?"
+2. ls           – "List everything in this drawer."
+3. cd FOLDER    – "Walk into that aisle."
+4. grep WORD file – "Find every card that mentions WORD."
+5. cp old new   – "Photocopy and date-stamp."
+6. history      – "Flip through yesterday's circ log."
+
+Pro-tip: press TAB to auto-complete names so you never mistype.
